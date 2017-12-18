@@ -1,4 +1,4 @@
-## Curso Avanzado de PHP
+## Tutorial Avanzado de PHP
 
 Durante este tutodial avanzado de PHP, descubra el poder de PHP a medida que lleva las habilidades de desarrollo de su sitio web al próximo nivel. Su instructor combina experiencias prácticas que le aseguran que tiene una comprensión sólida de los conceptos con ejemplos de codificación que incluyen archivos de ejercicios para que pueda obtener práctica real.
 
@@ -11,3 +11,8 @@ La capacitación avanzada en PHP continúa con temas sobre servicios web, intros
 ¿Estás listo para lanzar tus habilidades PHP al siguiente nivel?
 
 Este tutorial es una continuación del libro de PHP "PHP 7 Quick scripting reference de Mikael Olsson de la editorial APRESS.
+
+A continuación se muestra un indice de los topicos que se has escrito hasta la fecha: (18.12.2017)
+
+[0. Subida de archivo asíncrono con PHP](https://github.com/Intelguasoft/curso-master-php/wiki/0.-Subida-de-archivo-as%C3%ADncrono-con-PHP)
+[1. Registro e inicio de sesión de PHP - Administración del estado](https://github.com/Intelguasoft/curso-master-php/wiki/1.-Registro-e-inicio-de-sesi%C3%B3n-de-PHP---Administraci%C3%B3n-del-estado-(MySQLi))
