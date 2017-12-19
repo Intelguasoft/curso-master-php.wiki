@@ -1,12 +1,12 @@
 ## Tutorial Avanzado de PHP
 
-Durante este tutodial avanzado de PHP, descubra el poder de PHP a medida que lleva las habilidades de desarrollo de su sitio web al próximo nivel. Su instructor combina experiencias prácticas que le aseguran que tiene una comprensión sólida de los conceptos con ejemplos de codificación que incluyen archivos de ejercicios para que pueda obtener práctica real.
+Durante este tutorial avanzado de PHP, descubra el poder de PHP a medida que lleva las habilidades de desarrollo de su sitio web al próximo nivel. Su instructor combina experiencias prácticas que le aseguran que tiene una comprensión sólida de los conceptos con ejemplos de codificación que incluyen archivos de ejercicios para que pueda obtener práctica real.
 
-Siga a medida que aprende funciones, manipulación de fecha y hora, depuración y registro de aplicaciones. Descubra el uso de cadenas, REGEX, manejo de errores de tiempo de ejecución, el uso de recursos de archivos, manipulación de fechas de archivos, incluida la lectura y el análisis de datos en un formato de archivo CSV.
+Siga a medida que aprende sobre funciones de manipulación de fecha y hora, depuración y registro de aplicaciones. Descubra el uso de cadenas, REGEX, manejo de errores de tiempo de ejecución, el uso de archivos de recursos, manipulación de fechas de archivos, incluida la lectura y el análisis de datos en un formato de archivo CSV.
 
-Aprende métodos para el acceso a la base de datos, patrones de diseño, usando la función de correo, la extensión PEAR y el repositorio de aplicaciones, y cURL, una biblioteca que te permite realizar solicitudes HTTP.
+Aprende métodos para el acceso a la base de datos, patrones de diseño, usando la función de correo, la extensión y el repositorio de aplicaciones PEAR, y cURL, una biblioteca que te permite realizar solicitudes HTTP.
 
-La capacitación avanzada en PHP continúa con temas sobre servicios web, introspección y reflexión, Smarty Templates, sesiones, diferentes frameworks de PHP y algunas mejores prácticas de PHP.
+El tutorial avanzado en PHP continúa con temas sobre servicios web, introspección y reflexión, Smarty Templates, sesiones, diferentes frameworks de PHP y algunas mejores prácticas de PHP.
 
 ¿Estás listo para lanzar tus habilidades PHP al siguiente nivel?
 
